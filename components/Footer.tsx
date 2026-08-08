@@ -1,0 +1,57 @@
+import { CONTACT, NAV_LINKS, SITE } from "@/data/site-config";
+
+export default function Footer() {
+  return (
+    <footer className="border-t border-border py-14">
+      <div className="container-page flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
+        <div className="max-w-xs">
+          <a href="#top" className="font-display text-lg font-semibold tracking-tight text-ink">
+            Waleed<span className="text-accent">.</span>
+          </a>
+          <p className="mt-3 text-sm text-ink-secondary leading-relaxed">{SITE.description}</p>
+        </div>
+
+        <nav className="flex flex-wrap gap-x-8 gap-y-3">
+          {NAV_LINKS.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              className="link-underline text-sm text-ink-secondary hover:text-ink"
+            >
+              {link.label}
+            </a>
+          ))}
+        </nav>
+
+        <div className="flex flex-col gap-2 text-sm">
+          <a href={`mailto:${CONTACT.email}`} className="link-underline text-ink-secondary hover:text-ink">
+            {CONTACT.email}
+          </a>
+          <a
+            href={CONTACT.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="link-underline text-ink-secondary hover:text-ink"
+          >
+            LinkedIn
+          </a>
+          <a
+            href={CONTACT.twitter}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="link-underline text-ink-secondary hover:text-ink"
+          >
+            X / Twitter
+          </a>
+        </div>
+      </div>
+
+      <div className="container-page mt-10 flex flex-col-reverse gap-4 border-t border-border pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <p className="text-xs text-muted">
+          © {new Date().getFullYear()} {SITE.name}. All rights reserved.
+        </p>
+        <p className="text-xs text-muted">{SITE.location}</p>
+      </div>
+    </footer>
+  );
+}
