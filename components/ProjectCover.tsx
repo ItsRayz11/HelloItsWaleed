@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Project } from "@/data/projects";
+import { BRANDS } from "@/data/brands";
 
 // Real cover photo when available; falls back to an abstract editorial treatment otherwise.
 export default function ProjectCover({
@@ -40,6 +41,8 @@ export default function ProjectCover({
     );
   }
 
+  const brand = BRANDS.find((b) => b.slug === project.slug);
+
   return (
     <div
       className={`relative overflow-hidden rounded-2xl border border-border bg-surface ${className ?? ""}`}
@@ -65,6 +68,18 @@ export default function ProjectCover({
             aria-hidden
           />
         </div>
+
+        {brand && (
+          <div className="flex flex-1 items-center justify-center py-6">
+            <Image
+              src={brand.logo}
+              alt={`${brand.name} logo`}
+              width={brand.logoSize.width}
+              height={brand.logoSize.height}
+              className="h-auto max-h-16 w-auto max-w-[60%] object-contain opacity-90"
+            />
+          </div>
+        )}
 
         <div>
           <p className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-ink">

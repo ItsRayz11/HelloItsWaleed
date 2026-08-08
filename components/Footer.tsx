@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="container-page flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
         <div className="max-w-xs">
           <a href="#top" className="font-display text-lg font-semibold tracking-tight text-ink">
-            Waleed<span className="text-accent">.</span>
+            Hello It&apos;s Waleed<span className="text-accent">.</span>
           </a>
           <p className="mt-3 text-sm text-ink-secondary leading-relaxed">{SITE.description}</p>
         </div>

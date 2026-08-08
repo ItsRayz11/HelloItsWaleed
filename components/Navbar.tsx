@@ -37,7 +37,7 @@ export default function Navbar() {
         )}
       >
         <a href="#top" className="font-display text-lg font-semibold tracking-tight text-ink">
-          Waleed<span className="text-accent">.</span>
+          Hello It&apos;s Waleed<span className="text-accent">.</span>
         </a>
 
         <nav className="hidden md:flex items-center gap-8">

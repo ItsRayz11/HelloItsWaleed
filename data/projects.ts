@@ -44,7 +44,7 @@ export const PROJECTS: Project[] = [
     takeaway:
       "A structured ambassador program with clear ownership converts awareness into activations far more reliably than one-off promotions.",
     accent: "#2E6BFF",
-    coverImage: "/images/projects/bitget-wallet/cover.jpg",
+    coverImage: "/images/projects/bitget-wallet/gallery-2.jpg",
     gallery: [
       { src: "/images/projects/bitget-wallet/gallery-1.jpg", alt: "Bitget Wallet ambassador community meetup" },
       { src: "/images/projects/bitget-wallet/gallery-2.jpg", alt: "Bitget Wallet ambassadors group photo" },
@@ -103,7 +103,7 @@ export const PROJECTS: Project[] = [
     takeaway:
       "Community goodwill initiatives, like the Iftar charity event, build regional brand trust that pure marketing spend can't buy.",
     accent: "#00F0FF",
-    coverImage: "/images/projects/bitget/cover.jpg",
+    coverImage: "/images/projects/bitget/gallery-3.jpg",
     gallery: [
       { src: "/images/projects/bitget/gallery-1.jpg", alt: "Bitget Exchange Iftar charity event" },
       { src: "/images/projects/bitget/gallery-2.jpg", alt: "Bitget Exchange community Iftar gathering" },
