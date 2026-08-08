@@ -9,8 +9,8 @@ export default function Services() {
           <p className="eyebrow mb-5">Services</p>
           <h2 className="section-heading">What I can help with</h2>
           <p className="mt-6 text-lg text-ink-secondary leading-relaxed">
-            Practical, hands-on support for brands that need real community and growth work done —
-            not just a strategy deck.
+            Practical, hands-on support for brands that need real community and growth work done,
+            not another strategy deck.
           </p>
         </Reveal>
 

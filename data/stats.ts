@@ -3,7 +3,7 @@ export type Stat = { value: number; suffix: string; label: string };
 
 export const STATS: Stat[] = [
   { value: 6, suffix: "+", label: "Global Brands" },
-  { value: 2000, suffix: "+", label: "Users Onboarded (Bitget Wallet)" },
+  { value: 20000, suffix: "+", label: "Users Onboarded" },
   { value: 2, suffix: "M+", label: "Content Views Generated (Vantage Markets)" },
   { value: 3, suffix: "M+", label: "Audience Reach Supported (Coin Bureau)" },
 ];

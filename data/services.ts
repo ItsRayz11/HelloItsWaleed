@@ -22,7 +22,7 @@ export const SERVICES: Service[] = [
     index: "02",
     name: "Brand Ambassadorship & Representation",
     description:
-      "Representing your brand credibly in front of real people — online and in the room — the way Binance trusted me to.",
+      "Representing your brand credibly in front of real people, online and in the room, the way Binance trusted me to.",
     items: [
       "On-the-ground brand representation",
       "Community and industry relationship building",
@@ -58,7 +58,7 @@ export const SERVICES: Service[] = [
     index: "05",
     name: "Social Media & Content Management",
     description:
-      "Running social channels day-to-day — content, posting cadence, and paid boosting — for audiences from thousands to millions.",
+      "Running social channels day to day, from content and posting cadence to paid boosting, for audiences from thousands to millions.",
     items: [
       "Content planning and creation",
       "Paid ads and content boosting",

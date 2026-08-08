@@ -21,45 +21,14 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
-    slug: "bitget-wallet",
-    name: "Bitget Wallet",
-    category: "Web3 / Crypto Wallet",
-    role: "Affiliate & Ambassador Program Lead",
-    summary:
-      "Built the affiliate and ambassador engine behind Bitget Wallet Card, turning awareness into real card activations.",
-    headlineResult: "2,000+ users onboarded",
-    challenge:
-      "Bitget Wallet Card needed more than sign-ups — it needed a structured way to turn interest into active, spending cardholders, driven by a network of affiliates and on-the-ground advocates rather than paid ads alone.",
-    responsibilities: ["Partnerships", "Community Building", "Event Management", "Growth Campaigns"],
-    whatIDid: [
-      "Managed affiliates and growth campaigns for Bitget Wallet Card",
-      "Launched and managed the Bitget Wallet Ambassador Program from the ground up",
-      "Organized events and meetups to build awareness and onboard new users",
-      "Drove card activations and spending through consistent affiliate and community follow-through",
-    ],
-    results: [
-      "Onboarded 2,000+ users to the Card within a few months",
-      "Established a repeatable ambassador program structure still driving activations",
-    ],
-    takeaway:
-      "A structured ambassador program with clear ownership converts awareness into activations far more reliably than one-off promotions.",
-    accent: "#2E6BFF",
-    coverImage: "/images/projects/bitget-wallet/gallery-2.jpg",
-    gallery: [
-      { src: "/images/projects/bitget-wallet/gallery-1.jpg", alt: "Bitget Wallet ambassador community meetup" },
-      { src: "/images/projects/bitget-wallet/gallery-2.jpg", alt: "Bitget Wallet ambassadors group photo" },
-      { src: "/images/projects/bitget-wallet/gallery-3.jpg", alt: "Bitget Wallet team at a community event" },
-    ],
-  },
-  {
     slug: "binance",
     name: "Binance",
     category: "Web3 / Centralized Exchange",
     role: "Binance Angel & Brand Ambassador",
     summary:
-      "Represented Binance on the ground — organizing events and building the community relationships that pure digital marketing can't reach.",
+      "Represented Binance on the ground, organizing events and building the community relationships that pure digital marketing can't reach.",
     challenge:
-      "Binance needed a genuine, on-the-ground presence — someone who could represent the brand credibly in front of local crypto communities, creators, and industry professionals, not just push content online.",
+      "Binance needed a genuine, on-the-ground presence: someone who could represent the brand credibly in front of local crypto communities, creators, and industry professionals, not just push content online.",
     responsibilities: ["Brand Representation", "Event Management", "Community Building", "Partnerships"],
     whatIDid: [
       "Supported the brand across online and offline channels as a Binance Angel & Brand Ambassador",
@@ -71,13 +40,44 @@ export const PROJECTS: Project[] = [
       "Strengthened Binance's local visibility through sustained event activity and community engagement",
     ],
     takeaway:
-      "Trust in crypto is built face-to-face first — online promotion works best once that credibility already exists offline.",
+      "Trust in crypto gets built face-to-face first. Online promotion works best once that credibility already exists offline.",
     accent: "#F0B90B",
     coverImage: "/images/projects/binance/cover.jpg",
     gallery: [
       { src: "/images/projects/binance/gallery-1.jpg", alt: "Binance Workshop Pakistan group photo" },
       { src: "/images/projects/binance/gallery-2.jpg", alt: "Binance booth activation at a crypto conference" },
       { src: "/images/projects/binance/gallery-3.jpg", alt: "Binance community team at an event photo booth" },
+    ],
+  },
+  {
+    slug: "bitget-wallet",
+    name: "Bitget Wallet",
+    category: "Web3 / Crypto Wallet",
+    role: "Affiliate & Ambassador Program Lead",
+    summary:
+      "Built the affiliate and ambassador engine behind Bitget Wallet Card, turning awareness into real card activations.",
+    headlineResult: "20,000+ users onboarded",
+    challenge:
+      "Bitget Wallet Card needed more than sign-ups. It needed a structured way to turn interest into active, spending cardholders, driven by a network of affiliates and on-the-ground advocates rather than paid ads alone.",
+    responsibilities: ["Partnerships", "Community Building", "Event Management", "Growth Campaigns"],
+    whatIDid: [
+      "Managed affiliates and growth campaigns for Bitget Wallet Card",
+      "Launched and managed the Bitget Wallet Ambassador Program from the ground up",
+      "Organized events and meetups to build awareness and onboard new users",
+      "Drove card activations and spending through consistent affiliate and community follow-through",
+    ],
+    results: [
+      "Onboarded 20,000+ users to the Card within a few months",
+      "Established a repeatable ambassador program structure still driving activations",
+    ],
+    takeaway:
+      "A structured ambassador program with clear ownership converts awareness into activations far more reliably than one-off promotions.",
+    accent: "#2E6BFF",
+    coverImage: "/images/projects/bitget-wallet/gallery-2.jpg",
+    gallery: [
+      { src: "/images/projects/bitget-wallet/gallery-1.jpg", alt: "Bitget Wallet ambassador community meetup" },
+      { src: "/images/projects/bitget-wallet/gallery-2.jpg", alt: "Bitget Wallet ambassadors group photo" },
+      { src: "/images/projects/bitget-wallet/gallery-3.jpg", alt: "Bitget Wallet team at a community event" },
     ],
   },
   {
@@ -172,7 +172,7 @@ export const PROJECTS: Project[] = [
     summary:
       "Built bridges between ChainGPT and the startups, investors, and Web3 projects that could grow its ecosystem.",
     challenge:
-      "ChainGPT wanted to build stronger connections with promising startups, investors, and Web3 projects to unlock strategic partnerships and funding opportunities across its ecosystem.",
+      "ChainGPT wanted stronger connections with promising startups, investors, and Web3 projects, opening the door to partnerships and funding across its ecosystem.",
     responsibilities: ["Partnerships", "Business Development", "Research", "Strategy"],
     whatIDid: [
       "Helped ChainGPT connect with startups, investors, and Web3 projects",

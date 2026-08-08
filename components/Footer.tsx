@@ -1,4 +1,5 @@
 import { CONTACT, NAV_LINKS, SITE } from "@/data/site-config";
+import SocialIcons from "./SocialIcons";
 
 export default function Footer() {
   return (
@@ -43,6 +44,14 @@ export default function Footer() {
           >
             X / Twitter
           </a>
+          <a
+            href={CONTACT.telegram}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="link-underline text-ink-secondary hover:text-ink"
+          >
+            Telegram
+          </a>
         </div>
       </div>
 
@@ -50,7 +59,10 @@ export default function Footer() {
         <p className="text-xs text-muted">
           © {new Date().getFullYear()} {SITE.name}. All rights reserved.
         </p>
-        <p className="text-xs text-muted">{SITE.location}</p>
+        <div className="flex items-center gap-5">
+          <SocialIcons iconClassName="h-4 w-4" />
+          <p className="text-xs text-muted">{SITE.location}</p>
+        </div>
       </div>
     </footer>
   );

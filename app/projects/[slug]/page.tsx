@@ -23,10 +23,10 @@ export async function generateMetadata({
   if (!project) return {};
 
   return {
-    title: `${project.name} — Case Study`,
+    title: `${project.name} · Case Study`,
     description: project.summary,
     openGraph: {
-      title: `${project.name} — Case Study | ${SITE.name}`,
+      title: `${project.name} · Case Study | ${SITE.name}`,
       description: project.summary,
     },
   };

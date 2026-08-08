@@ -41,7 +41,7 @@ export const EXPERIENCE: ExperienceEntry[] = [
       "Managed affiliates and growth campaigns for Bitget Wallet Card",
       "Launched and managed the Bitget Wallet Ambassador Program",
       "Organized events and meetups to build awareness and onboard new users",
-      "Onboarded 2,000+ users to the Card within a few months, driving activations and spending",
+      "Onboarded 20,000+ users to the Card within a few months, driving activations and spending",
     ],
     slug: "bitget-wallet",
   },

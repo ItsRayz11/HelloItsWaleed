@@ -19,8 +19,8 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.domain),
   title: {
-    default: `${SITE.name} — ${SITE.role}`,
-    template: `%s — ${SITE.name}`,
+    default: `${SITE.name} · ${SITE.role}`,
+    template: `%s · ${SITE.name}`,
   },
   description: SITE.description,
   keywords: [
@@ -38,13 +38,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: SITE.domain,
-    title: `${SITE.name} — ${SITE.role}`,
+    title: `${SITE.name} · ${SITE.role}`,
     description: SITE.description,
     siteName: SITE.name,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE.name} — ${SITE.role}`,
+    title: `${SITE.name} · ${SITE.role}`,
     description: SITE.description,
   },
   robots: {

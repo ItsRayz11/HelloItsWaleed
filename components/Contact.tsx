@@ -3,6 +3,7 @@
 import { FormEvent, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { CONTACT, SITE } from "@/data/site-config";
+import SocialIcons from "./SocialIcons";
 
 type Status = "idle" | "loading" | "success" | "error";
 
@@ -68,11 +69,13 @@ export default function Contact() {
             Have a project in mind? Let&apos;s build something great.
           </h2>
           <p className="mt-6 text-lg text-ink-secondary leading-relaxed max-w-md">
-            Tell me a bit about your brand and what you&apos;re trying to grow — I&apos;ll get back
+            Tell me a bit about your brand and what you&apos;re trying to grow. I&apos;ll get back
             to you personally.
           </p>
 
-          <div className="mt-10 space-y-4 text-sm">
+          <SocialIcons className="mt-10" iconClassName="h-5 w-5" />
+
+          <div className="mt-8 space-y-4 text-sm">
             <a href={`mailto:${CONTACT.email}`} className="link-underline flex items-center gap-3 text-ink">
               <span className="text-muted">Email</span> {CONTACT.email}
             </a>
@@ -91,6 +94,14 @@ export default function Contact() {
               className="link-underline flex items-center gap-3 text-ink"
             >
               <span className="text-muted">X / Twitter</span> Follow along
+            </a>
+            <a
+              href={CONTACT.telegram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link-underline flex items-center gap-3 text-ink"
+            >
+              <span className="text-muted">Telegram</span> Message on Telegram
             </a>
             <p className="flex items-center gap-3 text-ink">
               <span className="text-muted">Location</span> {SITE.location}
@@ -113,7 +124,7 @@ export default function Contact() {
               >
                 <h3 className="font-display text-2xl font-semibold text-ink">Message sent.</h3>
                 <p className="mt-3 text-ink-secondary">
-                  Thanks for reaching out — I&apos;ll get back to you as soon as possible.
+                  Thanks for reaching out. I&apos;ll get back to you as soon as possible.
                 </p>
                 <button
                   type="button"

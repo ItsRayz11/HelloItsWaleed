@@ -31,19 +31,19 @@ export default function About() {
             <div className="mt-8 space-y-5 text-lg leading-relaxed text-ink-secondary max-w-2xl">
               <p>
                 I&apos;m a Growth Manager and Digital Marketing Specialist with experience building
-                vibrant online communities, creating engaging content, and driving brand awareness
-                across digital platforms.
+                online communities that stay active, creating content people actually engage with,
+                and growing brand awareness across digital platforms.
               </p>
               <p>
                 From startups to Web3 projects, I help brands connect with their audience and spark
-                conversations that matter — whether that means running events on the ground,
-                building an ambassador program from scratch, or growing a social channel that
-                actually gets seen.
+                conversations that matter. Sometimes that means running events on the ground,
+                sometimes it&apos;s building an ambassador program from scratch, and sometimes it&apos;s
+                just getting a social channel actually seen.
               </p>
               <p>
-                My work spans some of the biggest names in crypto — {BRANDS.slice(0, -1)
+                My work spans some of the biggest names in crypto, including {BRANDS.slice(0, -1)
                   .map((b) => b.name)
-                  .join(", ")}, and {BRANDS[BRANDS.length - 1]?.name} — across community, content,
+                  .join(", ")}, and {BRANDS[BRANDS.length - 1]?.name}, across community, content,
                 partnerships, and growth.
               </p>
             </div>

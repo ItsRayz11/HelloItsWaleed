@@ -8,16 +8,16 @@ export const SITE = {
   tagline:
     "I help Web3 and crypto brands turn cold audiences into communities that actually show up.",
   description:
-    "Growth Manager and Digital Marketing Specialist building vibrant online communities, ambassador programs, and content strategies for Web3 and crypto brands including Binance, Bitget, and Coin Bureau.",
-  location: "Add your city, country", // TODO
+    "Growth Manager and Digital Marketing Specialist building active online communities, ambassador programs, and content strategies for Web3 and crypto brands including Binance, Bitget, and Coin Bureau.",
+  location: "Pakistan",
   availability: "Available for new projects",
 };
 
 export const CONTACT = {
-  email: "hello@waleedahmad.com", // TODO: replace with real email
-  linkedin: "https://linkedin.com/in/your-profile", // TODO
-  twitter: "https://twitter.com/your-handle", // TODO
-  telegram: "", // TODO: optional, common in Web3 — add if used
+  email: "helloitswaleed@gmail.com",
+  linkedin: "https://www.linkedin.com/in/waleed-a6bb14286/",
+  twitter: "https://x.com/HelloItsWaleed",
+  telegram: "https://t.me/helloitswaleed",
 };
 
 export const NAV_LINKS = [

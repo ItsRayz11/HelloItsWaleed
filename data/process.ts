@@ -7,7 +7,7 @@ export const PROCESS_STEPS = [
   {
     index: "02",
     title: "Strategy",
-    description: "Turn that understanding into a clear plan — channels, partners, and campaigns.",
+    description: "Turn that understanding into a clear plan for channels, partners, and campaigns.",
   },
   {
     index: "03",
@@ -17,7 +17,7 @@ export const PROCESS_STEPS = [
   {
     index: "04",
     title: "Community",
-    description: "Build the relationships — affiliates, KOLs, ambassadors — that make growth compound.",
+    description: "Build the affiliate, KOL, and ambassador relationships that make growth compound.",
   },
   {
     index: "05",
