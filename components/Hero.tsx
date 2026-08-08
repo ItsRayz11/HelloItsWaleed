@@ -8,7 +8,7 @@ import { SITE } from "@/data/site-config";
 import { BRANDS } from "@/data/brands";
 
 // How often the spotlight moves to the next logo. Change this to speed up or slow down the effect.
-const LOGO_HIGHLIGHT_INTERVAL_MS = 60_000;
+const LOGO_HIGHLIGHT_INTERVAL_MS = 1_000;
 
 export default function Hero() {
   const shouldReduceMotion = useReducedMotion();
@@ -91,7 +91,7 @@ export default function Hero() {
           >
             <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[28px] border border-border bg-surface">
               <Image
-                src="/images/portrait/hero.jpg"
+                src="/images/portrait/about.jpg"
                 alt={SITE.name}
                 fill
                 priority

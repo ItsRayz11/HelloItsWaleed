@@ -11,7 +11,7 @@ export default function About() {
           <Reveal>
             <div className="relative aspect-[4/5] w-full max-w-md overflow-hidden rounded-[28px] border border-border bg-surface">
               <Image
-                src="/images/portrait/about.jpg"
+                src="/images/portrait/hero.jpg"
                 alt={`${SITE.name} portrait`}
                 fill
                 className="object-cover"
