@@ -67,47 +67,9 @@ export default function Hero() {
               Download CV
             </a>
           </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.7, delay: 0.5 }}
-            className="mt-14"
-          >
-            <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted mb-4">
-              Brands I&apos;ve worked with
-            </p>
-            <div className="flex flex-wrap items-center gap-x-9 gap-y-5">
-              {BRANDS.map((brand) => {
-                const logo = (
-                  <Image
-                    src={brand.logo}
-                    alt={brand.name}
-                    width={brand.logoSize.width}
-                    height={brand.logoSize.height}
-                    className="h-6 sm:h-7 w-auto object-contain grayscale opacity-60 transition-all duration-300 ease-premium group-hover:grayscale-0 group-hover:opacity-100"
-                  />
-                );
-                return brand.hasCaseStudy ? (
-                  <Link
-                    key={brand.slug}
-                    href={`/projects/${brand.slug}`}
-                    aria-label={brand.name}
-                    className="group"
-                  >
-                    {logo}
-                  </Link>
-                ) : (
-                  <span key={brand.slug} aria-label={brand.name} className="group">
-                    {logo}
-                  </span>
-                );
-              })}
-            </div>
-          </motion.div>
         </div>
 
-        <div className="lg:col-span-5">
+        <div className="lg:col-span-5 lg:-mt-10">
           <motion.div
             initial={{ opacity: 0, scale: shouldReduceMotion ? 1 : 0.94 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -146,6 +108,44 @@ export default function Hero() {
                 <p className="text-sm font-medium text-ink">{SITE.availability}</p>
               </div>
             </motion.div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.85, ease: [0.16, 1, 0.3, 1] }}
+            className="mt-10 mx-auto max-w-sm"
+          >
+            <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted mb-4 text-center">
+              Brands I&apos;ve worked with
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-x-7 gap-y-4">
+              {BRANDS.map((brand) => {
+                const logo = (
+                  <Image
+                    src={brand.logo}
+                    alt={brand.name}
+                    width={brand.logoSize.width}
+                    height={brand.logoSize.height}
+                    className="h-6 sm:h-7 w-auto object-contain grayscale opacity-60 transition-all duration-300 ease-premium group-hover:grayscale-0 group-hover:opacity-100"
+                  />
+                );
+                return brand.hasCaseStudy ? (
+                  <Link
+                    key={brand.slug}
+                    href={`/projects/${brand.slug}`}
+                    aria-label={brand.name}
+                    className="group"
+                  >
+                    {logo}
+                  </Link>
+                ) : (
+                  <span key={brand.slug} aria-label={brand.name} className="group">
+                    {logo}
+                  </span>
+                );
+              })}
+            </div>
           </motion.div>
         </div>
       </div>
