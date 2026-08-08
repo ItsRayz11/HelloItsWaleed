@@ -8,7 +8,7 @@ export default function Projects() {
       <div className="container-page">
         <Reveal className="max-w-2xl">
           <p className="eyebrow mb-5">Featured Projects</p>
-          <h2 className="section-heading">Selected work &amp; case studies</h2>
+          <h2 className="section-heading sm:whitespace-nowrap">Selected work &amp; case studies</h2>
           <p className="mt-6 text-lg text-ink-secondary leading-relaxed">
             A closer look at what I actually did, for who, and what came out of it.
           </p>

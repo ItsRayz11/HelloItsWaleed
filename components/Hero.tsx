@@ -76,9 +76,6 @@ export default function Hero() {
             <a href="#contact" className="btn-secondary">
               Let&apos;s Work Together
             </a>
-            <a href="/resume" className="link-underline text-sm font-medium text-ink-secondary">
-              Download CV
-            </a>
           </motion.div>
         </div>
 

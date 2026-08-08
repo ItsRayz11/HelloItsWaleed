@@ -24,7 +24,7 @@ const config: Config = {
       },
       fontSize: {
         "hero-mobile": ["2.75rem", { lineHeight: "1.08", letterSpacing: "-0.02em" }],
-        "hero-desktop": ["5.5rem", { lineHeight: "1.02", letterSpacing: "-0.025em" }],
+        "hero-desktop": ["3.75rem", { lineHeight: "1.1", letterSpacing: "-0.02em" }],
         "section-mobile": ["2.25rem", { lineHeight: "1.12", letterSpacing: "-0.015em" }],
         "section-desktop": ["3.25rem", { lineHeight: "1.08", letterSpacing: "-0.02em" }],
       },
