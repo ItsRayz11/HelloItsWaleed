@@ -40,22 +40,27 @@ export default function Contact() {
         body: JSON.stringify(payload),
       });
 
-      const result = await res.json();
+      const result = await res.json().catch(() => ({}));
 
       if (!res.ok) {
         if (result.errors) {
           setFieldErrors(result.errors);
           setStatus("idle");
         } else {
-          throw new Error(result.error || "Something went wrong.");
+          setFormError(
+            `${result.error || "Something went wrong."} Please email ${CONTACT.email} directly.`
+          );
+          setStatus("error");
         }
         return;
       }
 
       setStatus("success");
       form.reset();
-    } catch (err) {
-      setFormError("Something went wrong sending your message. Please try emailing directly.");
+    } catch {
+      setFormError(
+        `Something went wrong sending your message. Please email ${CONTACT.email} directly.`
+      );
       setStatus("error");
     }
   }
