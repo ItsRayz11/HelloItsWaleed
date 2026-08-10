@@ -1,6 +1,8 @@
 import Image from "next/image";
+import Link from "next/link";
 import { SITE } from "@/data/site-config";
 import { BRANDS } from "@/data/brands";
+import { PROJECTS } from "@/data/projects";
 import Reveal from "./Reveal";
 
 export default function About() {
@@ -50,6 +52,19 @@ export default function About() {
           </Reveal>
 
           <Reveal delay={0.2}>
+            <p className="eyebrow mt-10 mb-4">Selected Work</p>
+            <ul className="flex flex-wrap gap-2">
+              {PROJECTS.map((project) => (
+                <li key={project.slug}>
+                  <Link href={`/projects/${project.slug}`} className="tag hover:border-ink hover:text-ink transition-colors">
+                    {project.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Reveal>
+
+          <Reveal delay={0.3}>
             <a href="#experience" className="link-underline mt-8 inline-flex items-center gap-2 text-sm font-medium text-ink">
               More About My Experience →
             </a>

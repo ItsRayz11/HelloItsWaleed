@@ -140,33 +140,39 @@ export default async function ProjectPage({
           {/* Gallery */}
           <Reveal className="mt-24">
             <p className="eyebrow mb-5">Project Gallery</p>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              {project.gallery
-                ? project.gallery.map((image) => (
-                    <div
-                      key={image.src}
-                      className="relative aspect-square overflow-hidden rounded-2xl border border-border bg-surface"
-                    >
-                      <Image
-                        src={image.src}
-                        alt={image.alt}
-                        fill
-                        className="object-cover"
-                        sizes="(min-width: 640px) 33vw, 100vw"
-                      />
-                    </div>
-                  ))
-                : [0, 1, 2].map((i) => (
-                    <div
-                      key={i}
-                      className="aspect-square rounded-2xl border border-dashed border-border-strong bg-surface flex items-center justify-center"
-                    >
-                      <p className="text-xs text-muted text-center px-4">
-                        Add screenshot / visual {i + 1}
-                      </p>
-                    </div>
-                  ))}
-            </div>
+            {project.gallery ? (
+              /* Masonry columns: every photo keeps its own aspect ratio, so nothing is cropped. */
+              <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 [column-fill:balance]">
+                {project.gallery.map((image) => (
+                  <div
+                    key={image.src}
+                    className="mb-4 break-inside-avoid overflow-hidden rounded-2xl border border-border bg-surface"
+                  >
+                    <Image
+                      src={image.src}
+                      alt={image.alt}
+                      width={image.width}
+                      height={image.height}
+                      className="h-auto w-full"
+                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                    />
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                {[0, 1, 2].map((i) => (
+                  <div
+                    key={i}
+                    className="aspect-square rounded-2xl border border-dashed border-border-strong bg-surface flex items-center justify-center"
+                  >
+                    <p className="text-xs text-muted text-center px-4">
+                      Add screenshot / visual {i + 1}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            )}
           </Reveal>
 
           {/* Results */}

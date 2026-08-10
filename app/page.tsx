@@ -19,8 +19,8 @@ export default function Home() {
         <Stats />
         <About />
         <Services />
-        <Experience />
         <Projects />
+        <Experience />
         <Skills />
         <Process />
         <Contact />

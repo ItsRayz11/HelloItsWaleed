@@ -1,26 +1,27 @@
 import { CONTACT, NAV_LINKS, SITE } from "@/data/site-config";
 import SocialIcons from "./SocialIcons";
+import SectionLink from "./SectionLink";
 
 export default function Footer() {
   return (
     <footer className="border-t border-border py-14">
       <div className="container-page flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
         <div className="max-w-xs">
-          <a href="#top" className="font-display text-lg font-semibold tracking-tight text-ink">
+          <SectionLink hash="#top" className="font-display text-lg font-semibold tracking-tight text-ink">
             Hello It&apos;s Waleed<span className="text-accent">.</span>
-          </a>
+          </SectionLink>
           <p className="mt-3 text-sm text-ink-secondary leading-relaxed">{SITE.description}</p>
         </div>
 
         <nav className="flex flex-wrap gap-x-8 gap-y-3">
           {NAV_LINKS.map((link) => (
-            <a
+            <SectionLink
               key={link.href}
-              href={link.href}
+              hash={link.href}
               className="link-underline text-sm text-ink-secondary hover:text-ink"
             >
               {link.label}
-            </a>
+            </SectionLink>
           ))}
         </nav>
 

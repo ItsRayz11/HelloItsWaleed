@@ -13,14 +13,23 @@ export default function ProjectCover({
   if (project.coverImage) {
     return (
       <div className={`relative overflow-hidden rounded-2xl border border-border bg-surface ${className ?? ""}`}>
+        {/* Blurred copy fills the frame so the real photo can sit inside it uncropped. */}
+        <Image
+          src={project.coverImage}
+          alt=""
+          aria-hidden
+          fill
+          className="scale-125 object-cover blur-2xl saturate-150"
+          sizes="(min-width: 1024px) 40vw, 100vw"
+        />
         <Image
           src={project.coverImage}
           alt={`${project.name} cover`}
           fill
-          className="object-cover"
+          className="object-contain"
           sizes="(min-width: 1024px) 40vw, 100vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/0 to-black/0" aria-hidden />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/0 to-black/25" aria-hidden />
         <div className="relative flex h-full flex-col justify-between p-6 sm:p-8">
           <div className="flex items-center justify-between">
             <span className="tag border-white/30 bg-black/30 text-white backdrop-blur-sm">{project.category}</span>

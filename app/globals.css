@@ -13,6 +13,8 @@
 
   html {
     scroll-behavior: smooth;
+    /* Clears the fixed navbar so anchored sections don't land underneath it. */
+    scroll-padding-top: 6rem;
   }
 
   body {

@@ -15,8 +15,12 @@ export type Project = {
   accent: string; // used for the abstract cover treatment
   /** Real cover photo, e.g. "/images/projects/binance/cover.jpg". Falls back to ProjectCover when absent. */
   coverImage?: string;
-  /** Real photos for the case-study gallery. Falls back to placeholder tiles when absent. */
-  gallery?: { src: string; alt: string }[];
+  /**
+   * Real photos for the case-study gallery. Falls back to placeholder tiles when absent.
+   * width/height are the file's intrinsic pixel size — the gallery renders each photo at its
+   * own aspect ratio so nothing gets cropped.
+   */
+  gallery?: { src: string; alt: string; width: number; height: number }[];
 };
 
 export const PROJECTS: Project[] = [
@@ -44,9 +48,9 @@ export const PROJECTS: Project[] = [
     accent: "#F0B90B",
     coverImage: "/images/projects/binance/cover.jpg",
     gallery: [
-      { src: "/images/projects/binance/gallery-1.jpg", alt: "Binance Workshop Pakistan group photo" },
-      { src: "/images/projects/binance/gallery-2.jpg", alt: "Binance booth activation at a crypto conference" },
-      { src: "/images/projects/binance/gallery-3.jpg", alt: "Binance community team at an event photo booth" },
+      { src: "/images/projects/binance/gallery-1.jpg", alt: "Binance Workshop Pakistan group photo", width: 1200, height: 800 },
+      { src: "/images/projects/binance/gallery-2.jpg", alt: "Binance booth activation at a crypto conference", width: 1200, height: 800 },
+      { src: "/images/projects/binance/gallery-3.jpg", alt: "Binance community team at an event photo booth", width: 1200, height: 800 },
     ],
   },
   {
@@ -75,9 +79,9 @@ export const PROJECTS: Project[] = [
     accent: "#2E6BFF",
     coverImage: "/images/projects/bitget-wallet/gallery-2.jpg",
     gallery: [
-      { src: "/images/projects/bitget-wallet/gallery-1.jpg", alt: "Bitget Wallet ambassador community meetup" },
-      { src: "/images/projects/bitget-wallet/gallery-2.jpg", alt: "Bitget Wallet ambassadors group photo" },
-      { src: "/images/projects/bitget-wallet/gallery-3.jpg", alt: "Bitget Wallet team at a community event" },
+      { src: "/images/projects/bitget-wallet/gallery-1.jpg", alt: "Bitget Wallet ambassador community meetup", width: 1200, height: 1800 },
+      { src: "/images/projects/bitget-wallet/gallery-2.jpg", alt: "Bitget Wallet ambassadors group photo", width: 1200, height: 800 },
+      { src: "/images/projects/bitget-wallet/gallery-3.jpg", alt: "Bitget Wallet team at a community event", width: 1200, height: 800 },
     ],
   },
   {
@@ -105,9 +109,9 @@ export const PROJECTS: Project[] = [
     accent: "#00F0FF",
     coverImage: "/images/projects/bitget/gallery-3.jpg",
     gallery: [
-      { src: "/images/projects/bitget/gallery-1.jpg", alt: "Bitget Exchange Iftar charity event" },
-      { src: "/images/projects/bitget/gallery-2.jpg", alt: "Bitget Exchange community Iftar gathering" },
-      { src: "/images/projects/bitget/gallery-3.jpg", alt: "Bitget Exchange team at a regional event" },
+      { src: "/images/projects/bitget/gallery-1.jpg", alt: "Bitget Exchange Iftar charity event", width: 1200, height: 800 },
+      { src: "/images/projects/bitget/gallery-2.jpg", alt: "Bitget Exchange community Iftar gathering", width: 1200, height: 634 },
+      { src: "/images/projects/bitget/gallery-3.jpg", alt: "Bitget Exchange team at a regional event", width: 1200, height: 801 },
     ],
   },
   {
@@ -135,9 +139,9 @@ export const PROJECTS: Project[] = [
     accent: "#1E9E6B",
     coverImage: "/images/projects/vantage-markets/cover.jpg",
     gallery: [
-      { src: "/images/projects/vantage-markets/gallery-1.jpg", alt: "Vantage Markets brand event" },
-      { src: "/images/projects/vantage-markets/gallery-2.jpg", alt: "Behind the scenes on a Vantage Markets content shoot" },
-      { src: "/images/projects/vantage-markets/gallery-3.jpg", alt: "Vantage Markets Instagram content performance" },
+      { src: "/images/projects/vantage-markets/gallery-1.jpg", alt: "Vantage Markets brand event", width: 1200, height: 798 },
+      { src: "/images/projects/vantage-markets/gallery-2.jpg", alt: "Behind the scenes on a Vantage Markets content shoot", width: 1200, height: 1600 },
+      { src: "/images/projects/vantage-markets/gallery-3.jpg", alt: "Vantage Markets Instagram content performance", width: 641, height: 1280 },
     ],
   },
   {

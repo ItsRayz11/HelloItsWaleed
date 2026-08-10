@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { NAV_LINKS, SITE } from "@/data/site-config";
 import { cn } from "@/lib/utils";
+import SectionLink from "./SectionLink";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -36,26 +37,26 @@ export default function Navbar() {
           scrolled ? "bg-bg/80 backdrop-blur-md border border-border shadow-sm py-2 px-4" : "px-2"
         )}
       >
-        <a href="#top" className="font-display text-lg font-semibold tracking-tight text-ink">
+        <SectionLink hash="#top" className="font-display text-lg font-semibold tracking-tight text-ink">
           Hello It&apos;s Waleed<span className="text-accent">.</span>
-        </a>
+        </SectionLink>
 
         <nav className="hidden md:flex items-center gap-8">
           {NAV_LINKS.map((link) => (
-            <a
+            <SectionLink
               key={link.href}
-              href={link.href}
+              hash={link.href}
               className="link-underline text-sm font-medium text-ink-secondary hover:text-ink transition-colors"
             >
               {link.label}
-            </a>
+            </SectionLink>
           ))}
         </nav>
 
         <div className="hidden md:block">
-          <a href="#contact" className="btn-primary">
+          <SectionLink hash="#contact" className="btn-primary">
             Let&apos;s Work Together
-          </a>
+          </SectionLink>
         </div>
 
         <button
@@ -91,22 +92,22 @@ export default function Navbar() {
           >
             <div className="flex flex-col gap-1 rounded-2xl border border-border bg-bg p-4 shadow-lg">
               {NAV_LINKS.map((link) => (
-                <a
+                <SectionLink
                   key={link.href}
-                  href={link.href}
+                  hash={link.href}
                   onClick={() => setMenuOpen(false)}
                   className="rounded-lg px-3 py-3 text-base font-medium text-ink-secondary hover:bg-surface hover:text-ink transition-colors"
                 >
                   {link.label}
-                </a>
+                </SectionLink>
               ))}
-              <a
-                href="#contact"
+              <SectionLink
+                hash="#contact"
                 onClick={() => setMenuOpen(false)}
                 className="btn-primary mt-2 w-full"
               >
                 Let&apos;s Work Together
-              </a>
+              </SectionLink>
             </div>
           </motion.div>
         )}
