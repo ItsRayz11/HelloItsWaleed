@@ -1,6 +1,9 @@
 // Central place for identity + contact details.
 // NOTE: email / social links below are placeholders — replace with real ones before going live.
 export const SITE = {
+  /** The site's public identity — browser tabs, page titles, footer, social cards. */
+  brand: "Hello It's Waleed",
+  /** Waleed's real name. Only for the resume and search-engine person data. */
   name: "Waleed Ahmad",
   role: "Growth Manager & Digital Marketing Specialist",
   shortRole: "Growth & Web3 Marketing",
@@ -22,8 +25,8 @@ export const CONTACT = {
 
 export const NAV_LINKS = [
   { label: "About", href: "#about" },
-  { label: "Services", href: "#services" },
   { label: "Projects", href: "#projects" },
+  { label: "Services", href: "#services" },
   { label: "Experience", href: "#experience" },
   { label: "Skills", href: "#skills" },
   { label: "Contact", href: "#contact" },

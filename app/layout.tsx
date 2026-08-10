@@ -19,11 +19,12 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.domain),
   title: {
-    default: `${SITE.name} · ${SITE.role}`,
-    template: `%s · ${SITE.name}`,
+    default: `${SITE.brand} · ${SITE.role}`,
+    template: `%s · ${SITE.brand}`,
   },
   description: SITE.description,
   keywords: [
+    SITE.brand,
     SITE.name,
     "Growth Manager",
     "Digital Marketing Specialist",
@@ -38,13 +39,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: SITE.domain,
-    title: `${SITE.name} · ${SITE.role}`,
+    title: `${SITE.brand} · ${SITE.role}`,
     description: SITE.description,
-    siteName: SITE.name,
+    siteName: SITE.brand,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE.name} · ${SITE.role}`,
+    title: `${SITE.brand} · ${SITE.role}`,
     description: SITE.description,
   },
   robots: {
@@ -61,6 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@context": "https://schema.org",
     "@type": "Person",
     name: SITE.name,
+    alternateName: SITE.brand,
     jobTitle: SITE.role,
     description: SITE.description,
     url: SITE.domain,

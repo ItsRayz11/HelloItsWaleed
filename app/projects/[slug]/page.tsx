@@ -26,7 +26,7 @@ export async function generateMetadata({
     title: `${project.name} · Case Study`,
     description: project.summary,
     openGraph: {
-      title: `${project.name} · Case Study | ${SITE.name}`,
+      title: `${project.name} · Case Study | ${SITE.brand}`,
       description: project.summary,
     },
   };

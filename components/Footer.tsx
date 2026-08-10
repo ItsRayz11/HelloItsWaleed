@@ -58,7 +58,7 @@ export default function Footer() {
 
       <div className="container-page mt-10 flex flex-col-reverse gap-4 border-t border-border pt-6 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-xs text-muted">
-          © {new Date().getFullYear()} {SITE.name}. All rights reserved.
+          © {new Date().getFullYear()} {SITE.brand}. All rights reserved.
         </p>
         <div className="flex items-center gap-5">
           <SocialIcons iconClassName="h-4 w-4" />
