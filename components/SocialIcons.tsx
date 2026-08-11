@@ -41,11 +41,11 @@ function MailIcon(props: React.SVGProps<SVGSVGElement>) {
   );
 }
 
-const SOCIAL_LINKS = [
-  { name: "Email", href: `mailto:${CONTACT.email}`, Icon: MailIcon, external: false },
-  { name: "X / Twitter", href: CONTACT.twitter, Icon: XIcon, external: true },
-  { name: "Telegram", href: CONTACT.telegram, Icon: TelegramIcon, external: true },
-  { name: "LinkedIn", href: CONTACT.linkedin, Icon: LinkedInIcon, external: true },
+export const SOCIAL_LINKS = [
+  { name: "Email", value: CONTACT.email, href: `mailto:${CONTACT.email}`, Icon: MailIcon, external: false },
+  { name: "LinkedIn", value: "Connect on LinkedIn", href: CONTACT.linkedin, Icon: LinkedInIcon, external: true },
+  { name: "X / Twitter", value: "Follow along", href: CONTACT.twitter, Icon: XIcon, external: true },
+  { name: "Telegram", value: "Message on Telegram", href: CONTACT.telegram, Icon: TelegramIcon, external: true },
 ];
 
 export default function SocialIcons({
