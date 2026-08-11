@@ -46,11 +46,13 @@ export const PROJECTS: Project[] = [
     takeaway:
       "Trust in crypto gets built face-to-face first. Online promotion works best once that credibility already exists offline.",
     accent: "#F0B90B",
-    coverImage: "/images/projects/binance/cover.jpg",
+    coverImage: "/images/projects/binance/gallery-1.jpg",
     gallery: [
-      { src: "/images/projects/binance/gallery-1.jpg", alt: "Binance Workshop Pakistan group photo", width: 1200, height: 800 },
-      { src: "/images/projects/binance/gallery-2.jpg", alt: "Binance booth activation at a crypto conference", width: 1200, height: 800 },
-      { src: "/images/projects/binance/gallery-3.jpg", alt: "Binance community team at an event photo booth", width: 1200, height: 800 },
+      { src: "/images/projects/binance/gallery-1.jpg", alt: "Binance team group photo at the branded exhibition booth", width: 2000, height: 1334 },
+      { src: "/images/projects/binance/gallery-2.jpg", alt: "Binance representative with branded merchandise at a conference booth", width: 2000, height: 1333 },
+      { src: "/images/projects/binance/gallery-3.jpg", alt: "Binance Workshop Pakistan group photo", width: 2000, height: 1333 },
+      { src: "/images/projects/binance/gallery-4.jpg", alt: "Binance team at an Exchange the World event booth", width: 2000, height: 1333 },
+      { src: "/images/projects/binance/gallery-5.jpg", alt: "Binance ambassadors posed at a conference activation", width: 1024, height: 768 },
     ],
   },
   {
@@ -77,11 +79,13 @@ export const PROJECTS: Project[] = [
     takeaway:
       "A structured ambassador program with clear ownership converts awareness into activations far more reliably than one-off promotions.",
     accent: "#2E6BFF",
-    coverImage: "/images/projects/bitget-wallet/gallery-2.jpg",
+    coverImage: "/images/projects/bitget-wallet/gallery-1.jpg",
     gallery: [
-      { src: "/images/projects/bitget-wallet/gallery-1.jpg", alt: "Bitget Wallet ambassador community meetup", width: 1200, height: 1800 },
-      { src: "/images/projects/bitget-wallet/gallery-2.jpg", alt: "Bitget Wallet ambassadors group photo", width: 1200, height: 800 },
-      { src: "/images/projects/bitget-wallet/gallery-3.jpg", alt: "Bitget Wallet team at a community event", width: 1200, height: 800 },
+      { src: "/images/projects/bitget-wallet/gallery-1.jpg", alt: "Bitget Wallet ambassador team group photo", width: 2000, height: 1333 },
+      { src: "/images/projects/bitget-wallet/gallery-2.jpg", alt: "Bitget Wallet ambassadors posing together", width: 1333, height: 2000 },
+      { src: "/images/projects/bitget-wallet/gallery-3.jpg", alt: "Bitget Wallet team members at the event", width: 2000, height: 1333 },
+      { src: "/images/projects/bitget-wallet/gallery-4.jpg", alt: "Bitget Wallet team members chatting at the event", width: 1333, height: 2000 },
+      { src: "/images/projects/bitget-wallet/gallery-5.jpg", alt: "Bitget Wallet ambassadors group photo, second angle", width: 1333, height: 2000 },
     ],
   },
   {
@@ -107,11 +111,11 @@ export const PROJECTS: Project[] = [
     takeaway:
       "Community goodwill initiatives, like the Iftar charity event, build regional brand trust that pure marketing spend can't buy.",
     accent: "#00F0FF",
-    coverImage: "/images/projects/bitget/gallery-3.jpg",
+    coverImage: "/images/projects/bitget/gallery-1.jpg",
     gallery: [
-      { src: "/images/projects/bitget/gallery-1.jpg", alt: "Bitget Exchange Iftar charity event", width: 1200, height: 800 },
-      { src: "/images/projects/bitget/gallery-2.jpg", alt: "Bitget Exchange community Iftar gathering", width: 1200, height: 634 },
-      { src: "/images/projects/bitget/gallery-3.jpg", alt: "Bitget Exchange team at a regional event", width: 1200, height: 801 },
+      { src: "/images/projects/bitget/gallery-1.jpg", alt: "Bitget Exchange team posed at the Iftar charity event backdrop", width: 2000, height: 1335 },
+      { src: "/images/projects/bitget/gallery-2.jpg", alt: "Bitget Exchange Iftar charity event with the community", width: 2000, height: 1333 },
+      { src: "/images/projects/bitget/gallery-3.jpg", alt: "Bitget Exchange Iftar charity event, wide view with attendees seated", width: 1712, height: 904 },
     ],
   },
   {
@@ -137,11 +141,14 @@ export const PROJECTS: Project[] = [
     takeaway:
       "Pairing owned content with the right creator collaborations compounds reach faster than either working alone.",
     accent: "#1E9E6B",
-    coverImage: "/images/projects/vantage-markets/cover.jpg",
+    coverImage: "/images/projects/vantage-markets/gallery-1.jpg",
     gallery: [
-      { src: "/images/projects/vantage-markets/gallery-1.jpg", alt: "Vantage Markets brand event", width: 1200, height: 798 },
-      { src: "/images/projects/vantage-markets/gallery-2.jpg", alt: "Behind the scenes on a Vantage Markets content shoot", width: 1200, height: 1600 },
-      { src: "/images/projects/vantage-markets/gallery-3.jpg", alt: "Vantage Markets Instagram content performance", width: 641, height: 1280 },
+      { src: "/images/projects/vantage-markets/gallery-1.jpg", alt: "Vantage Markets content creators studio portrait", width: 1500, height: 2000 },
+      { src: "/images/projects/vantage-markets/gallery-2.jpg", alt: "Vantage Markets brand event, host presenting on stage", width: 1331, height: 2000 },
+      { src: "/images/projects/vantage-markets/gallery-3.jpg", alt: "Vantage Markets team member presenting a gift bag at a brand event", width: 2000, height: 1331 },
+      { src: "/images/projects/vantage-markets/gallery-4.jpg", alt: "Behind the scenes on a Vantage Markets content shoot", width: 1500, height: 2000 },
+      { src: "/images/projects/vantage-markets/gallery-5.jpg", alt: "Vantage Markets content team on a green screen set", width: 2000, height: 1930 },
+      { src: "/images/projects/vantage-markets/gallery-6.jpg", alt: "Vantage Markets Instagram content performance overview", width: 641, height: 1280 },
     ],
   },
   {
