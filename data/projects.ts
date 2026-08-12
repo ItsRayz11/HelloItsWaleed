@@ -141,7 +141,7 @@ export const PROJECTS: Project[] = [
     takeaway:
       "Pairing owned content with the right creator collaborations compounds reach faster than either working alone.",
     accent: "#1E9E6B",
-    coverImage: "/images/projects/vantage-markets/gallery-2.jpg",
+    coverImage: "/images/projects/vantage-markets/gallery-3.jpg",
     gallery: [
       { src: "/images/projects/vantage-markets/gallery-2.jpg", alt: "Vantage Markets brand event, host presenting on stage", width: 1331, height: 2000 },
       { src: "/images/projects/vantage-markets/gallery-1.jpg", alt: "Vantage Markets content creators studio portrait", width: 1500, height: 2000 },

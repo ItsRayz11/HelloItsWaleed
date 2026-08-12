@@ -138,10 +138,10 @@ export default async function ProjectPage({
           </div>
 
           {/* Gallery */}
-          <Reveal className="mt-24">
-            <p className="eyebrow mb-5">Project Gallery</p>
-            {project.gallery ? (
-              /* Masonry columns: every photo keeps its own aspect ratio, so nothing is cropped. */
+          {project.gallery && (
+            <Reveal className="mt-24">
+              <p className="eyebrow mb-5">Project Gallery</p>
+              {/* Masonry columns: every photo keeps its own aspect ratio, so nothing is cropped. */}
               <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 [column-fill:balance]">
                 {project.gallery.map((image) => (
                   <div
@@ -159,21 +159,8 @@ export default async function ProjectPage({
                   </div>
                 ))}
               </div>
-            ) : (
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                {[0, 1, 2].map((i) => (
-                  <div
-                    key={i}
-                    className="aspect-square rounded-2xl border border-dashed border-border-strong bg-surface flex items-center justify-center"
-                  >
-                    <p className="text-xs text-muted text-center px-4">
-                      Add screenshot / visual {i + 1}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            )}
-          </Reveal>
+            </Reveal>
+          )}
 
           {/* Results */}
           <Reveal className="mt-24 rounded-2xl border border-border bg-surface p-8 sm:p-12">
