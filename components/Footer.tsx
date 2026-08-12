@@ -1,4 +1,4 @@
-import { CONTACT, NAV_LINKS, SITE } from "@/data/site-config";
+import { NAV_LINKS, SITE } from "@/data/site-config";
 import SocialIcons from "./SocialIcons";
 import SectionLink from "./SectionLink";
 
@@ -24,36 +24,6 @@ export default function Footer() {
             </SectionLink>
           ))}
         </nav>
-
-        <div className="flex flex-col gap-2 text-sm">
-          <a href={`mailto:${CONTACT.email}`} className="link-underline text-ink-secondary hover:text-ink">
-            {CONTACT.email}
-          </a>
-          <a
-            href={CONTACT.linkedin}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="link-underline text-ink-secondary hover:text-ink"
-          >
-            LinkedIn
-          </a>
-          <a
-            href={CONTACT.twitter}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="link-underline text-ink-secondary hover:text-ink"
-          >
-            X / Twitter
-          </a>
-          <a
-            href={CONTACT.telegram}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="link-underline text-ink-secondary hover:text-ink"
-          >
-            Telegram
-          </a>
-        </div>
       </div>
 
       <div className="container-page mt-10 flex flex-col-reverse gap-4 border-t border-border pt-6 sm:flex-row sm:items-center sm:justify-between">
