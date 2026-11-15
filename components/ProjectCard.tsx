@@ -26,7 +26,7 @@ export default function ProjectCard({ project }: { project: Project }) {
             <div className="flex items-start justify-between gap-4">
               <h3 className="font-display text-xl font-semibold text-ink">{project.name}</h3>
               {project.headlineResult && (
-                <span className="tag shrink-0">{project.headlineResult}</span>
+                <span className="tag max-w-[60%] shrink-0 whitespace-normal text-center leading-snug">{project.headlineResult}</span>
               )}
             </div>
             <p className="mt-2 text-sm text-muted">{project.role}</p>

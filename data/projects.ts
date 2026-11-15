@@ -56,6 +56,39 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
+    slug: "vantage-markets",
+    name: "Vantage Markets",
+    category: "Trading / Financial Services",
+    role: "Social Media & Content Growth",
+    summary:
+      "Grew Vantage Markets' Instagram from the ground up into a real content and paid-media engine.",
+    headlineResult: "10K+ followers · 2M+ views",
+    challenge:
+      "Vantage Markets needed a stronger, more consistent Instagram presence capable of both organic engagement and paid content performance to reach its target trading audience.",
+    responsibilities: ["Social Media", "Content Management", "Paid Ads", "Digital Marketing"],
+    whatIDid: [
+      "Built and managed the company's online presence with a strong focus on Instagram",
+      "Managed social media, content creation, paid ads, and content boosting",
+      "Collaborated with Web2 female influencers and a professional studio agency to produce content",
+    ],
+    results: [
+      "Grew Instagram to 10K+ followers",
+      "Generated 2M+ views across content and boosted campaigns",
+    ],
+    takeaway:
+      "Pairing owned content with the right creator collaborations compounds reach faster than either working alone.",
+    accent: "#1E9E6B",
+    coverImage: "/images/projects/vantage-markets/gallery-3.jpg",
+    gallery: [
+      { src: "/images/projects/vantage-markets/gallery-2.jpg", alt: "Vantage Markets brand event, host presenting on stage", width: 1331, height: 2000 },
+      { src: "/images/projects/vantage-markets/gallery-1.jpg", alt: "Vantage Markets content creators studio portrait", width: 1500, height: 2000 },
+      { src: "/images/projects/vantage-markets/gallery-3.jpg", alt: "Vantage Markets team member presenting a gift bag at a brand event", width: 2000, height: 1331 },
+      { src: "/images/projects/vantage-markets/gallery-4.jpg", alt: "Behind the scenes on a Vantage Markets content shoot", width: 1500, height: 2000 },
+      { src: "/images/projects/vantage-markets/gallery-5.jpg", alt: "Vantage Markets content team on a green screen set", width: 2000, height: 1930 },
+      { src: "/images/projects/vantage-markets/gallery-6.jpg", alt: "Vantage Markets Instagram content performance overview", width: 641, height: 1280 },
+    ],
+  },
+  {
     slug: "bitget-wallet",
     name: "Bitget Wallet",
     category: "Web3 / Crypto Wallet",
@@ -111,44 +144,11 @@ export const PROJECTS: Project[] = [
     takeaway:
       "Community goodwill initiatives, like the Iftar charity event, build regional brand trust that pure marketing spend can't buy.",
     accent: "#00F0FF",
-    coverImage: "/images/projects/bitget/gallery-1.jpg",
+    coverImage: "/images/projects/bitget/gallery-2.jpg",
     gallery: [
       { src: "/images/projects/bitget/gallery-1.jpg", alt: "Bitget Exchange team posed at the Iftar charity event backdrop", width: 2000, height: 1335 },
       { src: "/images/projects/bitget/gallery-2.jpg", alt: "Bitget Exchange Iftar charity event with the community", width: 2000, height: 1333 },
       { src: "/images/projects/bitget/gallery-3.jpg", alt: "Bitget Exchange Iftar charity event, wide view with attendees seated", width: 1712, height: 904 },
-    ],
-  },
-  {
-    slug: "vantage-markets",
-    name: "Vantage Markets",
-    category: "Trading / Financial Services",
-    role: "Social Media & Content Growth",
-    summary:
-      "Grew Vantage Markets' Instagram from the ground up into a real content and paid-media engine.",
-    headlineResult: "10K+ followers · 2M+ views",
-    challenge:
-      "Vantage Markets needed a stronger, more consistent Instagram presence capable of both organic engagement and paid content performance to reach its target trading audience.",
-    responsibilities: ["Social Media", "Content Management", "Paid Ads", "Digital Marketing"],
-    whatIDid: [
-      "Built and managed the company's online presence with a strong focus on Instagram",
-      "Managed social media, content creation, paid ads, and content boosting",
-      "Collaborated with Web2 female influencers and a professional studio agency to produce content",
-    ],
-    results: [
-      "Grew Instagram to 10K+ followers",
-      "Generated 2M+ views across content and boosted campaigns",
-    ],
-    takeaway:
-      "Pairing owned content with the right creator collaborations compounds reach faster than either working alone.",
-    accent: "#1E9E6B",
-    coverImage: "/images/projects/vantage-markets/gallery-3.jpg",
-    gallery: [
-      { src: "/images/projects/vantage-markets/gallery-2.jpg", alt: "Vantage Markets brand event, host presenting on stage", width: 1331, height: 2000 },
-      { src: "/images/projects/vantage-markets/gallery-1.jpg", alt: "Vantage Markets content creators studio portrait", width: 1500, height: 2000 },
-      { src: "/images/projects/vantage-markets/gallery-3.jpg", alt: "Vantage Markets team member presenting a gift bag at a brand event", width: 2000, height: 1331 },
-      { src: "/images/projects/vantage-markets/gallery-4.jpg", alt: "Behind the scenes on a Vantage Markets content shoot", width: 1500, height: 2000 },
-      { src: "/images/projects/vantage-markets/gallery-5.jpg", alt: "Vantage Markets content team on a green screen set", width: 2000, height: 1930 },
-      { src: "/images/projects/vantage-markets/gallery-6.jpg", alt: "Vantage Markets Instagram content performance overview", width: 641, height: 1280 },
     ],
   },
   {
