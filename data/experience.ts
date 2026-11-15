@@ -22,6 +22,17 @@ export const EXPERIENCE: ExperienceEntry[] = [
     slug: "binance",
   },
   {
+    company: "Vantage Markets",
+    role: "Social Media & Content Growth",
+    summary: "Built the company's Instagram presence into a real content and paid-media engine.",
+    contributions: [
+      "Managed social media, content creation, paid ads, and content boosting",
+      "Grew Instagram to 10K+ followers and generated 2M+ views",
+      "Collaborated with Web2 female influencers and a professional studio agency to produce content",
+    ],
+    slug: "vantage-markets",
+  },
+  {
     company: "Bitget",
     role: "Affiliate & Regional Growth Support",
     summary: "Connected the exchange with regional affiliates and KOLs, supporting local leadership.",
@@ -44,17 +55,6 @@ export const EXPERIENCE: ExperienceEntry[] = [
       "Onboarded 20,000+ users to the Card within a few months, driving activations and spending",
     ],
     slug: "bitget-wallet",
-  },
-  {
-    company: "Vantage Markets",
-    role: "Social Media & Content Growth",
-    summary: "Built the company's Instagram presence into a real content and paid-media engine.",
-    contributions: [
-      "Managed social media, content creation, paid ads, and content boosting",
-      "Grew Instagram to 10K+ followers and generated 2M+ views",
-      "Collaborated with Web2 female influencers and a professional studio agency to produce content",
-    ],
-    slug: "vantage-markets",
   },
   {
     company: "Coin Bureau",
