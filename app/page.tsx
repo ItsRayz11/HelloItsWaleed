@@ -5,6 +5,7 @@ import About from "@/components/About";
 import Services from "@/components/Services";
 import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
+import Events from "@/components/Events";
 import Skills from "@/components/Skills";
 import Process from "@/components/Process";
 import Contact from "@/components/Contact";
@@ -19,6 +20,7 @@ export default function Home() {
         <Stats />
         <About />
         <Projects />
+        <Events />
         <Services />
         <Experience />
         <Skills />
